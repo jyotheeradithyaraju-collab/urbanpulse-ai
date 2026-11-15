@@ -37,3 +37,4 @@ The app opens at **http://localhost:8501** in your browser.
 Enable the **"Use IBM watsonx.ai for explanations"** checkbox in the sidebar.  
 Set `WATSONX_API_KEY`, `WATSONX_URL`, `WATSONX_PROJECT_ID`, and optionally `WATSONX_MODEL_ID` in `.env`.  
 Install the extra dependency: `pip install ibm-watsonx-ai`
+"# urbanpulse.ai" 
